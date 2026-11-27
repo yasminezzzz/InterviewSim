@@ -1,0 +1,10 @@
+.idea/
+.venv/
+venv/
+data/
+datasets/
+
+models/
+voice/
+__pycache__/
+*.mp3
